@@ -1,0 +1,1209 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="point" id="point">
+	<SimpleField name="id" type="float"></SimpleField>
+</Schema>
+<Folder><name>point</name>
+  <Placemark id="point.1">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5185818151642,60.083872533421</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.2">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0867581279632,59.8365048198482</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.3">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">2</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5964036895425,59.9604190311033</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.4">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">3</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1951768787959,59.7971370034918</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.5">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">4</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5793318225946,60.0812365613857</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.6">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">5</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5941734655168,60.0726093137165</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.7">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">6</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3594670782013,59.8410566599459</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.8">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">7</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4584105409843,60.0539505922258</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.9">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">8</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2091387267522,59.8995887492202</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.10">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">9</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.17950555453,60.0736592778426</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.11">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">10</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.450004328492,59.8818863226331</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.12">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">11</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4587175009516,59.994112609186</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.13">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">12</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1713738838992,60.0254655006475</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.14">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">13</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1687981970601,60.0355152224452</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.15">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">14</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.289562671643,59.9776181908023</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.16">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">15</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.6080181357983,59.9296938973725</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.17">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">16</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2205847956272,59.8496528134454</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.18">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">17</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3225000494491,59.8781933066367</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.19">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">18</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2076428874674,59.8658390330388</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.20">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">19</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5406701500221,59.8783277107016</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.21">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">20</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3405479260079,59.9026973732865</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.22">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">21</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2860186526894,59.9647152125382</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.23">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">22</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2619439778629,60.0335642886811</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.24">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">23</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2201794378245,60.0760641961025</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.25">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">24</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1472528837643,59.8773358511688</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.26">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">25</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3442945979916,59.9510393217541</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.27">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">26</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.435506731887,60.0911777305311</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.28">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1908814838011,60.1154616949037</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.29">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">28</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5517575133589,60.0134334414328</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.30">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">29</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3309121056612,60.0507092072675</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.31">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4613859301246,59.8874238575917</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.32">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">31</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1781914467968,59.8299906956988</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.33">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">32</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2511231014902,59.8642840669545</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.34">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">33</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4185563849358,60.0906294276786</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.35">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">34</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3315984416516,59.992778665138</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.36">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">35</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4107872333604,59.9397322695345</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.37">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">36</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.312483999291,59.9124776574973</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.38">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">37</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1253823257603,59.854445373346</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.39">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">38</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1140107435019,59.9390019832162</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.40">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">39</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1072388108292,59.8707139428424</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.41">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">40</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0856466009015,60.0413611034067</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.42">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">41</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3088900389948,60.1181135328547</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.43">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">42</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5596848387873,60.0715484979789</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.44">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">43</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3052755303276,59.8686000449685</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.45">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">44</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1814678025705,59.9558383066489</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.46">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">45</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5903385066924,59.9455232738519</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.47">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">46</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2872488049834,59.9875362628676</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.48">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">47</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5380438679408,59.9094901841897</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.49">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">48</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2154560882679,59.9609183989385</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.50">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">49</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5329755948017,60.0788744859997</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.51">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">50</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4630065098537,59.9705890088542</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.52">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">51</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1996320339964,60.1199968775705</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.53">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">52</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5084151455569,59.8738727574131</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.54">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">53</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5463767219704,59.9979078160051</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.55">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">54</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2709883791342,59.9310506708985</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.56">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">55</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3251071439204,60.0028145533115</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.57">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">56</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4704043465787,59.9906596024202</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.58">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">57</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.295495736353,60.0728142894818</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.59">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">58</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3986708711676,59.8756827650536</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.60">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">59</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1278516513742,60.1047653777801</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.61">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">60</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2077043950856,59.9150469242014</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.62">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">61</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5010549937648,59.8240381157059</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.63">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">62</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4966646625721,59.8878903800907</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.64">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">63</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.150544036702,59.8879991178307</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.65">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">64</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5746334863683,59.9844273008876</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.66">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">65</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2642913068448,59.8304106949161</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.67">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">66</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3025402803174,59.8199130140965</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.68">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">67</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3844502220963,60.0114690974151</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.69">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">68</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5513913945656,59.8578379379227</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.70">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">69</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4132679568096,60.0920269522368</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.71">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">70</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3095712697667,59.9574778882184</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.72">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">71</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2652079063762,59.9528054350024</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.73">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">72</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1298670324074,60.071090250298</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.74">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">73</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4093553134987,59.9722549740343</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.75">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">74</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1035861642714,60.0989575167425</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.76">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">75</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2638683181373,59.9686315595929</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.77">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">76</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3799170832344,60.0065848315596</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.78">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">77</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.128622594457,59.9441197044306</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.79">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">78</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.296107528819,59.8163505770025</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.80">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">79</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2872368818514,59.9746059037885</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.81">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">80</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.522356362002,60.0799700764706</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.82">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">81</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5593800877932,60.0676098228922</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.83">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">82</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4891565224184,59.9797261602008</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.84">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">83</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2501742550559,59.9252510769989</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.85">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">84</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5352866388718,59.9281131316796</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.86">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">85</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3771553970049,59.9544880307133</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.87">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">86</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4880135479406,60.0595340389117</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.88">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">87</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1360865711168,59.8276576270187</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.89">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">88</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0894580117041,60.0095193315426</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.90">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">89</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0833718365781,60.0294961100792</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.91">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">90</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4793340034334,59.9937986192975</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.92">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">91</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3790937431118,59.9256090244889</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.93">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">92</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3569709246022,59.9319313880286</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.94">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">93</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3934093999703,59.8126802474044</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.95">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">94</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3968784760444,60.0123300453164</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.96">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">95</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2542305829222,59.8371169791589</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.97">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">96</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1292728198033,59.9084991509542</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.98">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">97</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4575986345973,59.8443023961559</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.99">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">98</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3229765547719,59.9098868175526</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.100">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">99</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4902534585037,59.879189609273</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.101">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">100</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2436128062122,59.8809945018534</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.102">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">101</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5261834321547,60.0857387576023</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.103">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">102</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4526914062216,59.8231389005644</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.104">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">103</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1086065281698,59.8619685392412</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.105">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">104</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4276143388053,59.795203909093</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.106">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">105</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5784278992153,59.9868575977946</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.107">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">106</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2690347151641,59.9550848628478</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.108">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">107</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5434959142166,59.7929080943575</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.109">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">108</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5266380696323,60.0607142112887</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.110">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">109</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1164544783057,59.8010125798071</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.111">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">110</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5454569352682,59.9092314065733</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.112">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">111</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5424560320874,60.0339315948989</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.113">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">112</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2873574826824,60.1217269777917</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.114">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">113</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5442176580115,59.8443515235479</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.115">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">114</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2802568661774,59.8371498903896</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.116">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">115</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5224412466366,59.84753906571</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.117">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">116</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0958189280575,59.9356507348894</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.118">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">117</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2966837855999,60.0935725921046</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.119">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">118</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4517304996413,59.8596826938089</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.120">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">119</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4391349234446,59.8469514473372</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.121">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">120</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3025632925126,59.9315111916569</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.122">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">121</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5913607534736,59.9133275199233</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.123">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">122</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2387381737429,59.987594940808</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.124">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">123</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.211009221608,60.0893884826498</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.125">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">124</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2947066380913,59.8233854736252</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.126">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">125</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2292622475838,59.9300699617216</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.127">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">126</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3274346728725,60.04247762301</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.128">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">127</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1995771520848,59.9749471407566</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.129">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">128</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1541049173815,60.1108963939811</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.130">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">129</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3824002604427,60.0125506984302</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.131">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">130</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5377352760458,60.0029295485138</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.132">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">131</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2998888842889,60.1213910851053</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.133">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">132</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1374485524297,59.9095246051265</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.134">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">133</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.6052300804245,60.0129678097944</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.135">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">134</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2193799666947,59.9912210247495</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.136">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">135</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2557381590666,59.9889235747766</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.137">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">136</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5371569603448,59.8523965699553</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.138">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">137</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3913110674076,59.8659738942121</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.139">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">138</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0788369017702,59.9348356543823</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.140">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">139</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5895220846886,60.0531601395124</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.141">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">140</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2844008587335,60.0297764815039</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.142">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">141</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2000362132471,59.8356692588972</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.143">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">142</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2386973419,60.0802987227211</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.144">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">143</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2821323289585,59.7940975113265</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.145">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">144</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.338611890345,60.0392405404722</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.146">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">145</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3688651049678,60.0424588997931</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.147">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">146</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1439178238787,59.8440325862868</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.148">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">147</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2020163356817,60.0308445642828</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.149">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">148</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3644269924622,59.9485033248018</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.150">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">149</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3394124492966,59.9531087309236</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.151">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">150</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4941830847556,59.9085030353383</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.152">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">151</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.12115020288,59.8754536640984</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.153">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">152</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5779123265727,59.9198970427153</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.154">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">153</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3198285936415,59.8937011091296</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.155">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">154</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1882562863833,59.812172461154</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.156">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">155</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.586852639396,60.0431726779201</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.157">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">156</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4725948580739,59.8424876136601</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.158">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">157</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1691667602365,59.9254901195265</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.159">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">158</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5579209693795,59.8840534593587</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.160">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">159</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3424423767323,59.9476758519551</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.161">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">160</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2875189817242,59.8613515843922</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.162">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">161</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.6043425772453,59.8505104934415</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.163">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">162</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0986860320769,59.8284777528934</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.164">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">163</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3160819592277,59.9535195638616</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.165">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">164</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5269517090062,60.0558490612096</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.166">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">165</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4293764208411,59.9710161979954</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.167">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">166</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5862313822575,60.082064949635</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.168">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">167</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3267725487345,59.823025893522</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.169">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">168</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1574174857242,59.9739506307</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.170">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">169</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4721628064156,60.0572090086466</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.171">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">170</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.080900198619,60.0803093675666</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.172">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">171</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.403491782507,59.8629062245565</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.173">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">172</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.334952815506,60.038688337085</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.174">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">173</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3134388728777,60.030524549583</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.175">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">174</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5285021577881,60.1209593053588</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.176">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">175</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2097950109611,60.0258487871526</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.177">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">176</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4533480713174,59.9399219488834</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.178">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">177</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3976742793325,59.9760236310031</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.179">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">178</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1765021717693,59.8816051360407</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.180">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">179</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3678647747964,59.8671477745374</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.181">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">180</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5181878780127,60.1149243348913</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.182">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">181</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2794071507408,59.9897135249446</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.183">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">182</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1296257138662,60.0424263880657</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.184">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">183</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0830581755845,59.7929025293853</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.185">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">184</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2518462712953,60.0592644266144</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.186">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">185</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.0950826518793,60.0323225908961</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.187">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">186</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1310696561179,60.1107697689652</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.188">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">187</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.5684312039333,60.0319533830878</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.189">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">188</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3632896711015,59.8787391628947</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.190">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">189</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3416857245681,60.0049525469322</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.191">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">190</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3058183805756,59.9101871889479</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.192">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">191</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4707588721118,60.0904152981364</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.193">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">192</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4381896363377,59.8628539240625</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.194">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">193</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1317756985458,60.1103265654566</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.195">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">194</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.577059775708,60.1218809880296</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.196">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">195</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.4201205973713,59.8641594277315</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.197">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">196</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.298920796993,59.865413214944</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.198">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">197</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.1403274687788,60.0084163953505</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.199">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">198</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.3805818166193,59.9703317250344</coordinates></Point>
+  </Placemark>
+  <Placemark id="point.200">
+	<ExtendedData><SchemaData schemaUrl="#point">
+		<SimpleData name="id">199</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>30.2833392998463,59.9580946195336</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
